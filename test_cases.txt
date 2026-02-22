@@ -1,0 +1,106 @@
+# Test Cases for Student Grade Calculator
+# Each case shows the actual console output
+
+--------------------------------------------------
+Input:
+Name: Alice
+Marks: 95
+
+Expected Output:
+RESULT FOR Alice:
+Marks: 95/100
+Grade: A
+Outstanding work! Keep shining.
+--------------------------------------------------
+
+Input:
+Name: Bob
+Marks: 85
+
+Expected Output:
+RESULT FOR Bob:
+Marks: 85/100
+Grade: B
+Great job! You're doing really well.
+--------------------------------------------------
+
+Input:
+Name: Charlie
+Marks: 72
+
+Expected Output:
+RESULT FOR Charlie:
+Marks: 72/100
+Grade: C
+Good effort! Keep pushing forward.
+--------------------------------------------------
+
+Input:
+Name: Diana
+Marks: 65
+
+Expected Output:
+RESULT FOR Diana:
+Marks: 65/100
+Grade: D
+You passed, but you can aim higher.
+--------------------------------------------------
+
+Input:
+Name: Ethan
+Marks: 40
+
+Expected Output:
+RESULT FOR Ethan:
+Marks: 40/100
+Grade: F
+Don't give up! Learn from mistakes and try again.
+--------------------------------------------------
+
+# Edge Cases
+
+Input:
+Name: Fiona
+Marks: 100
+
+Expected Output:
+RESULT FOR Fiona:
+Marks: 100/100
+Grade: A
+Outstanding work! Keep shining.
+--------------------------------------------------
+
+Input:
+Name: George
+Marks: 0
+
+Expected Output:
+RESULT FOR George:
+Marks: 0/100
+Grade: F
+Don't give up! Learn from mistakes and try again.
+--------------------------------------------------
+
+Input:
+Name: Hannah
+Marks: -5
+
+Expected Output:
+Invalid input. Marks must be between 0 and 100.
+--------------------------------------------------
+
+Input:
+Name: Ian
+Marks: 105
+
+Expected Output:
+Invalid input. Marks must be between 0 and 100.
+--------------------------------------------------
+
+Input:
+Name: Jack
+Marks: abc
+
+Expected Output:
+Please enter a valid number.
+--------------------------------------------------
